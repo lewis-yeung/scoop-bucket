@@ -1,0 +1,61 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
+    "version": "5.12.3",
+    "description": "A full-scenario AI workbench from Tencent (China version).",
+    "homepage": "https://www.codebuddy.cn",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://www.codebuddy.cn/document/term"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.3.45538627-ecf7b820.exe#/dl.7z",
+            "hash": "490454c9449a89bc65c183e782145d745a498bea862f5fd9c704a5d6795de160"
+        }
+    },
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir/`$PLUGINSDIR/app-64.7z\" \"$dir\"",
+            "Remove-Item @(",
+            "  \"$dir/`$*\"",
+            "  \"$dir/Uninst*\"",
+            ") -Force -Recurse -ErrorAction SilentlyContinue",
+            "$env:WB_SHT_INSTDIR = $dir",
+            "$env:WB_SHT_LOG = \"$env:TEMP/.workbuddy/logs/register.log\"",
+            "& powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"$dir/share-target/scripts/register.ps1\"",
+            "[IO.File]::WriteAllBytes(",
+            "  \"$dir/activation.record\",",
+            "  [Text.Encoding]::ASCII.GetBytes(\"WB-ACTIVATION-1`n1`nhealthy`n$version`n-`n0`n\")",
+            ")"
+        ]
+    },
+    "post_install": "create_startmenu_shortcuts $manifest $original_dir $global $architecture",
+    "uninstaller": {
+        "script": [
+            "$env:WB_SHT_LOG = \"$env:TEMP/.workbuddy/logs/unregister.log\"",
+            "& powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"$dir/share-target/scripts/unregister.ps1\""
+        ]
+    },
+    "shortcuts": [
+        [
+            "WorkBuddy.exe",
+            "WorkBuddy"
+        ]
+    ],
+    "checkver": {
+        "url": "https://www.codebuddy.cn/v2/update?platform=workbuddy-win32-x64-user",
+        "jsonpath": "$.url",
+        "regex": "https://(?<urlwithoutschema>.*/WorkBuddy-win32-x64-user-(?<version>[\\d.]+)\\.\\d+-(?<hash>[\\w.]+)\\.exe)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://$matchUrlwithoutschema#/dl.7z",
+                "hash": {
+                    "url": "https://www.codebuddy.cn/v2/update?platform=workbuddy-win32-x64-user",
+                    "jsonpath": "$.sha256hash"
+                }
+            }
+        }
+    }
+}
