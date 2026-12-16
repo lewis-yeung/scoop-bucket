@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "9.9.37.261103",
+    "version": "9.9.38.261202",
     "description": "An instant messaging software built with Electron and developed by Tencent.",
     "homepage": "https://im.qq.com/",
     "license": {
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ExLei/Software-Mirror/releases/download/v9.9.37.261103/QQ_9.9.37.261103_x64.exe#/dl.7z",
-            "hash": "5cd7c13e36b391f88b2ad272fa870d74f476135b64244844ec0ad7ac7b411b48"
+            "url": "https://github.com/ExLei/Software-Mirror/releases/download/v9.9.38.261202/QQ_9.9.38.261202_x64.exe#/dl.7z",
+            "hash": "210da461038eed54d757084d74cc9bee4a2f04ca4fbecab91d332b0b3b627e45"
         },
         "32bit": {
-            "url": "https://github.com/ExLei/Software-Mirror/releases/download/v9.9.37.261103/QQ_9.9.37.261103_x86.exe#/dl.7z",
-            "hash": "7313318a45602e21bd293ee49d4780af55f400ad31c7b76a7f8a6d4b0eb37a4f"
+            "url": "https://github.com/ExLei/Software-Mirror/releases/download/v9.9.38.261202/QQ_9.9.38.261202_x86.exe#/dl.7z",
+            "hash": "72d7aaac87bf143e57df40dd050353c6d94cba06172e789e88ce3938c63b1e60"
         }
     },
     "extract_dir": "Files",
