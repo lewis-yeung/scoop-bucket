@@ -1,14 +1,14 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "9.0.3",
+    "version": "9.0.4",
     "description": "A simple disk benchmark software.",
     "homepage": "https://crystalmark.info/en/software/crystaldiskmark/",
     "license": {
         "identifier": "MIT",
         "url": "https://crystalmark.info/en/software/crystaldiskmark/crystaldiskmark-license/"
     },
-    "url": "https://onboardcloud.dl.sourceforge.net/project/crystaldiskmark/9.0.3/CrystalDiskMark9_0_3.zip",
-    "hash": "sha1:11d0e20ede20029af2c6a42de70b80be48186dc5",
+    "url": "https://onboardcloud.dl.sourceforge.net/project/crystaldiskmark/9.0.4/CrystalDiskMark9_0_4.zip",
+    "hash": "sha1:b73b37caa780b660dc19ed7e9e39c0bc2c29a2bc",
     "architecture": {
         "64bit": {
             "shortcuts": [
