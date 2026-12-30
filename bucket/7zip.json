@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "26.06",
+    "version": "26.07",
     "description": "A multi-format file archiver with a high compression ratio.",
     "homepage": "https://www.7-zip.org/",
     "license": {
@@ -11,31 +11,31 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://www.7-zip.org/a/7z2606-x64.exe#/setup.exe",
+                "https://www.7-zip.org/a/7z2607-x64.exe#/setup.exe",
                 "https://www.7-zip.org/a/7zr.exe"
             ],
             "hash": [
-                "9b697f65ecc2d9b0152f5ee96d72dde522a7827690349d9307935dacf40f42ec",
+                "8e060d5a418d7f546bfe731676c8eccf7955f529f17b15a33bf4059200c37e49",
                 "256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282"
             ]
         },
         "32bit": {
             "url": [
-                "https://www.7-zip.org/a/7z2606.exe#/setup.exe",
+                "https://www.7-zip.org/a/7z2607.exe#/setup.exe",
                 "https://www.7-zip.org/a/7zr.exe"
             ],
             "hash": [
-                "5e38f80c3752de43887e7a99ad10668c14bf64dcc929a636510b54616ea7dec7",
+                "7c6d5ef34280b52054b140a7879556bb355e409ca78614f5f93069b2bfe73506",
                 "256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282"
             ]
         },
         "arm64": {
             "url": [
-                "https://www.7-zip.org/a/7z2606-arm64.exe#/setup.exe",
+                "https://www.7-zip.org/a/7z2607-arm64.exe#/setup.exe",
                 "https://www.7-zip.org/a/7zr.exe"
             ],
             "hash": [
-                "036a00d478ef81f4b4b85fb37b0f934d558341f3f51aa7d36d2a26454740e625",
+                "bec93af5b000d67803afe3190fff6d4194132fadd77aaf1719eeedbd86b54178",
                 "256feca8e274e5da655e2a284fabafd9f554365eb164862089dacd4e8276d282"
             ]
         }
